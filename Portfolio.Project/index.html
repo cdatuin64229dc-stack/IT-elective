@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cliff Keifer B. Datuin | Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icons/ckd.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">    
+        <nav class="site-nav" aria-label="Main">
+            <a class="monogram" href="#top" aria-label="Student Portfolio home">
+                <span aria-hidden="true">&lt;/&gt;</span> Student Portfolio
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Navigation menu"
+                    aria-controls="nav-links" aria-expanded="false" hidden>
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path class="menu-icon" d="M3 5h18 M3 12h18 M3 19h18"/>
+                    <path class="close-icon" d="M5 5l14 14 M19 5L5 19"/>
+                </svg>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#recent-projects">Recent Projects</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-name">
+            <div class="hero-copy">
+                <p class="eyebrow">IT Student &amp; Aspiring Web Developer</p>
+                <h1 id="hero-name">
+                    <span class="greeting">Hi, I’m</span>
+                    <span>Cliff Keifer</span>
+                    <span>B. Datuin</span>
+                </h1>
+                <p class="hero-intro">I’m learning how websites work, from the layout you see on screen to the database behind a reservation.</p>
+                <a class="hero-button" href="#recent-projects">
+                    View recent projects
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                         stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 4v16m-7-7 7 7 7-7"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="portrait-frame">
+                <div class="portrait-outline">
+                    <img class="profile-photo" src="assets/images/cliff-datuin.png"
+                         width="997" height="997" fetchpriority="high" alt="Cliff Keifer B. Datuin">
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" id="recent-projects" aria-labelledby="recent-projects-heading">
+            <h2 id="recent-projects-heading">Recent Projects</h2>
+            <article class="project-card" id="project" aria-labelledby="project-heading">
+                <div>
+                    <p class="eyebrow">Featured Project</p>
+                    <h3 id="project-heading">Abdel Dry Goods Online Reservation</h3>
+                    <p>I built a website where customers can reserve products online and pick them up at the store. I designed the pages and connected them to the database.</p>
+                    <dl>
+                        <dt>Role</dt>
+                        <dd>Solo developer</dd>
+                        <dt>Frontend</dt>
+                        <dd>HTML, CSS, JavaScript</dd>
+                        <dt>Database</dt>
+                        <dd>Supabase (PostgreSQL)</dd>
+                    </dl>
+                </div>
+                <div class="project-preview">
+                    <img src="assets/images/abdel-dry-goods.png" width="1240" height="650"
+                         alt="Abdel Dry Goods homepage showing product categories and in-store pickup information">
+                    <a class="project-link" href="https://abdel-reservix.onrender.com/">
+                        Visit live site
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 19 19 5M6 5h13v13"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <p id="activities">I built the three smaller projects below on my own for class using HTML and CSS.</p>
+            <div class="columns">
+                <article class="activity-card">
+                    <div class="preview">
+                        <img src="assets/images/hello-world.png" width="480" height="300" alt="">
+                    </div>
+                    <h3>Hello World</h3>
+                    <p>My first HTML page uses a heading, a dashed border, and padding to frame a greeting.</p>
+                    <a href="activities/hello-world/index.html">Open Hello World</a>
+                </article>
+                <article class="activity-card">
+                    <div class="preview">
+                        <img src="assets/images/my-favorites.png" width="800" height="500" alt="">
+                    </div>
+                    <h3>My Favorites</h3>
+                    <p>Six of my favorite pastimes in a photo grid that switches from three columns to one on small screens.</p>
+                    <a href="activities/my-favorites/index.html">Open My Favorites</a>
+                </article>
+                <article class="activity-card">
+                    <div class="preview">
+                        <img src="assets/images/login.png" width="480" height="300" alt="">
+                    </div>
+                    <h3>Login Page</h3>
+                    <p>I practiced arranging form fields and a button. This is a layout exercise, so it doesn't sign anyone in.</p>
+                    <a href="activities/login/index.html">Open Login Page</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section" id="service" aria-labelledby="skills">
+            <!-- Keep the original #skills bookmark on the heading. -->
+            <h2 id="skills">Service</h2>
+            <div class="columns">
+                <div class="service-card">
+                    <h3>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/>
+                        </svg>
+                        Web Page Development
+                    </h3>
+                    <p>I build web pages in HTML, from a simple login form to a product catalog visitors can browse.</p>
+                </div>
+                <div class="service-card">
+                    <h3>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="3"/>
+                            <path d="M3 9h18M10 9v12"/>
+                        </svg>
+                        Responsive Design
+                    </h3>
+                    <p>I use CSS to adapt layouts to different screens. My Favorites shows three columns on desktop and one on phones.</p>
+                </div>
+                <div class="service-card">
+                    <h3>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m8 8 13 5-6 2-2 6L8 8ZM3 3l2 2M2 10h2m6-8v2M4 16l1-1M16 4l-1 1"/>
+                        </svg>
+                        Database Integration
+                    </h3>
+                    <p>I connect websites to databases. For Abdel Dry Goods, I used JavaScript to save product reservations in Supabase.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section split" id="about" aria-labelledby="about-heading">
+            <div>
+                <h2 id="about-heading">About Me</h2>
+                <p>As a third-year IT student, I'm still discovering which area of web development interests me most. I enjoy exploring both frontend and backend development, from designing interfaces to understanding how data is stored.</p>
+                <p>My school activities and personal projects give me opportunities to practice problem-solving, adapt to challenges, and gradually improve my skills.</p>
+            </div>
+            <div class="education">
+                <h3>Education</h3>
+                <p><strong>University of Mindanao Digos College</strong></p>
+                <p>Bachelor of Science in Information Technology (BSIT)</p>
+                <p>Third year</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="certificates" aria-labelledby="certificates-heading">
+            <h2 id="certificates-heading">Certificates</h2>
+            <article class="certificate split">
+                <img class="certificate-preview" src="assets/certificates/abdel-deployment.png"
+                     width="1440" height="1018" loading="lazy"
+                     alt="Certificate of System Deployment awarded to Cliff Keifer Datuin for Abdel Dry Goods Online Reservation">
+                <div class="event-details">
+                    <h3>Abdel Dry Goods Online Reservation</h3>
+                    <p class="award">Certificate of System Deployment</p>
+                    <p>I deployed the reservation and inventory system for Abdel Dry Goods as part of my System Integration and Architecture project.</p>
+                    <p>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="16" rx="3"/>
+                            <path d="M7 3v4m10-4v4M3 10h18"/>
+                        </svg>
+                        <time datetime="2026-12-20">December 20, 2026</time>
+                    </p>
+                    <a class="certificate-link" href="assets/certificates/abdel-deployment.pdf"
+                       aria-label="View full PDF of the Abdel Dry Goods Certificate of System Deployment">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M9 12h6m-6 4h6"/>
+                        </svg>
+                        View full PDF
+                    </a>
+                </div>
+            </article>
+            <article class="certificate split">
+                <img class="certificate-preview" src="assets/certificates/ai-unlocked.jpg"
+                     width="1440" height="1018"
+                     alt="AI UNLOCKED certificate of participation awarded to Cliff Keifer B. Datuin">
+                <div class="event-details">
+                    <h3>AI UNLOCKED: Exploring the Future of Artificial Intelligence</h3>
+                    <p class="award">Certificate of Participation</p>
+                    <p>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="16" rx="3"/>
+                            <path d="M7 3v4m10-4v4M3 10h18"/>
+                        </svg>
+                        <time datetime="2026-12-12">December 12, 2026</time>
+                    </p>
+                    <a class="certificate-link" href="assets/certificates/ai-unlocked.pdf"
+                       aria-label="View full PDF of the AI UNLOCKED certificate">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M9 12h6m-6 4h6"/>
+                        </svg>
+                        View full PDF
+                    </a>
+                </div>
+            </article>
+            <article class="certificate split">
+                <img class="certificate-preview" src="assets/certificates/codecraft-expo-2026.jpg"
+                     width="1440" height="1018"
+                     alt="CodeCraft Expo 2026 certificate of participation awarded to Cliff Keifer B. Datuin">
+                <div class="event-details">
+                    <h3>CodeCraft Expo 2026</h3>
+                    <p class="award">Certificate of Participation</p>
+                    <p>Participated in CodeCraft Expo 2026, presenting a developed system and demonstrating creativity, collaboration, and technical skills.</p>
+                    <p>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="16" rx="3"/>
+                            <path d="M7 3v4m10-4v4M3 10h18"/>
+                        </svg>
+                        <time datetime="2026-05-28">May 28, 2026</time>
+                    </p>
+                    <p>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        Dr. Luisa E. Tinio Gymnasium, UM Digos College
+                    </p>
+                    <a class="certificate-link" href="assets/certificates/codecraft-expo-2026.pdf"
+                       aria-label="View full PDF of the CodeCraft Expo 2026 certificate">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M9 12h6m-6 4h6"/>
+                        </svg>
+                        View full PDF
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>Cliff Keifer B. Datuin</strong>
+            <div class="footer-links">
+                <a href="https://github.com/cdatuin64229dc-stack">
+                    GitHub
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 19 19 5M6 5h13v13"/>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/cliffdatuin/">
+                    Facebook
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 19 19 5M6 5h13v13"/>
+                    </svg>
+                </a>
+                <a href="mailto:c.datuin.64229.dc@umindanao.edu.ph">
+                    Email me
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="2" y="4" width="20" height="16" rx="3"/>
+                        <path d="m3 6 9 7 9-7"/>
+                    </svg>
+                </a>
+                <a class="back-to-top" href="#top">
+                    Back to top
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 20V4m-7 7 7-7 7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
